@@ -1,21 +1,10 @@
-![The receipts research desk: 33 quotes, 16 sources, one blocked page](https://raw.githubusercontent.com/shattradingle/receipts/main/docs/screenshots/desk-light.png)
+### ExotericTar
 
-### Keyless tools for AI agents
+Systems, vertical SaaS, and deterministic tooling — London, UK.
 
-Three free tools for people who make agents do the research. No API key, no login, no cloud in any of them.
-
-| repo | what it does | surface |
-| --- | --- | --- |
-| **[receipts](https://github.com/shattradingle/receipts)** | A research desk that only quotes what it fetched | [live board](https://shattradingle.github.io/receipts/) · CLI · MCP |
-| **[reddit-rail](https://github.com/shattradingle/reddit-rail)** | Reddit search and whole comment trees without Reddit's API | CLI · MCP |
-| **[osint-rail](https://github.com/shattradingle/osint-rail)** | One seed in, a sourced dossier out, every claim with its URL | CLI · MCP |
-
-Every one: standard-library Python, tests on Linux/macOS/Windows, an honest limits section, no model in the data path, and a README that says what breaks.
-
-- [receipts](https://github.com/shattradingle/receipts): 126 tests · `uvx --from git+… receipts demo`
-- [reddit-rail](https://github.com/shattradingle/reddit-rail): 41 tests · `uvx --from git+… reddit ask "question"`
-- [osint-rail](https://github.com/shattradingle/osint-rail): 98 tests · `uvx --from git+… osint-rail case example.com --depth 0`
-
-Also here: [dsh-mobile-ui](https://github.com/shattradingle/dsh-mobile-ui) (a phone layout for the DeepSeek Harness web UI) and [my site](https://shattradingle.github.io/).
-
-Engineering student in London. I build agent infrastructure, data rails and the occasional CAD tool.
+| System | Stack & Core Mechanism | Measured Proof |
+| :--- | :--- | :--- |
+| **[DockCheck](https://github.com/shattradingle/dockcheck)** ([live](https://dockcheck.tier3claims.com)) | Deterministic parcel/LTL & 3PL auditor; Python FastAPI + zero-dep CF Worker JS, immutable cents SQLite ledger, `Idempotency-Key` | `98,368 rows/s` JS · `41,630 rows/s` Python · cent-exact parity |
+| **[wa-agent-bridge](https://github.com/shattradingle/wa-agent-bridge)** | Polyglot Go (`whatsmeow`) + Python stdlib async bridge, LID self-chat filter, anti-echo state machine | Shared cross-language JSON contract tests (`16` Go + `90` pytest) |
+| **[llm-router](https://github.com/shattradingle/llm-router)** | Stdlib OpenAI-compatible role router, serial pilot gate, spend caps, fsynced JSONL resume | `14,261 items/s` · `3.4 ms` zero-call resume (`102` tests) |
+| **[tuff-edit](https://github.com/shattradingle/tuff-edit)** | Typed Python + `ffmpeg` beat-grid & cut-grid video pipeline with YuNet subject tracking & ASS hooks | `212` tests · `0` lint advisories |
