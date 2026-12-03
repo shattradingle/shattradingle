@@ -1,6 +1,7 @@
 ### ExotericTar
 
-Systems, vertical SaaS, and deterministic tooling — London, UK.
+Systems, vertical SaaS, and deterministic tooling — London, UK.  
+Portfolio & engineering notes: **https://shattradingle.github.io/**
 
 | System | Stack & Core Mechanism | Measured Proof |
 | :--- | :--- | :--- |
