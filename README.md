@@ -1,4 +1,4 @@
-### ExotericTar
+### 
 
 Small tools, parsers, and backend services in Python, Go, and JavaScript. London, UK.  
 Site: [shattradingle.github.io](https://shattradingle.github.io/)
