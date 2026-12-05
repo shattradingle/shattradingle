@@ -3,7 +3,7 @@
 Small tools, parsers, and backend services in Python, Go, and JavaScript. London, UK.  
 Site: [shattradingle.github.io](https://shattradingle.github.io/)
 
-- **[geo-rails](https://github.com/shattradingle/geo-rails)**: visual geolocation engine that pairs vision-language hypotheses with LightGlue/XFeat geometric verification, StreetCLIP/PLONK/GeoCLIP priors, and close-in street-view matching.
+- **[geo-rails](https://github.com/shattradingle/geo-rails)**: pins raw photos to street coordinates without EXIF using vision models, LightGlue/XFeat geometric checks, StreetCLIP/PLONK/GeoCLIP priors, and close-in street-view matching.
 - **[dockcheck](https://github.com/shattradingle/dockcheck)** ([live](https://dockcheck.tier3claims.com)): carrier invoice auditor and 3PL reconciler in Python (FastAPI, SQLite) and browser/edge JS, checked against shared golden parity fixtures.
 - **[wa-agent-bridge](https://github.com/shattradingle/wa-agent-bridge)**: Go (`whatsmeow`) and Python stdlib bridge for WhatsApp's "Message Yourself" chat with LID self-chat isolation, pre-send echo suppression, and shared JSON Schema contract tests.
 - **[llm-router](https://github.com/shattradingle/llm-router)**: stdlib-only OpenAI-compatible role router and resumable bulk JSONL runner with a serial pilot gate, reply validation retries, and spend caps.
