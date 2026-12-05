@@ -9,3 +9,4 @@ Site: [shattradingle.github.io](https://shattradingle.github.io/)
 - **[llm-router](https://github.com/shattradingle/llm-router)**: stdlib-only OpenAI-compatible role router and resumable bulk JSONL runner with a serial pilot gate, reply validation retries, and spend caps.
 - **[reddit-rail](https://github.com/shattradingle/reddit-rail)**: stdlib-only CLI and stdio MCP server for searching Reddit and reading full comment trees via Arctic Shift with a local SQLite cache.
 - **[tuff-edit](https://github.com/shattradingle/tuff-edit)**: Python, OpenCV, and `ffmpeg` pipeline that re-cuts a source video onto a reference edit's cut and beat grid.
+- **[trade-demo-engine](https://github.com/shattradingle/trade-demo-engine)**: stdlib-only auditor that checks local business sites for mobile, SEO, and contact-form gaps and compiles static HTML previews.
